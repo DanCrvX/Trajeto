@@ -1,0 +1,96 @@
+{
+  "locale": "pt-BR",
+  "skip": "Pular para o conteúdo",
+  "place": "Uberlândia, Brasil",
+  "available": "Busco estágio em IA",
+  "language_label": "Idioma do site",
+  "home_label": "Danilo Carvalho · Início",
+  "nav_label": "Navegação principal",
+  "menu_label": "Menu",
+  "contact_label": "Entre em contato",
+  "nav_projects": "Projetos",
+  "nav_journey": "Trajetória",
+  "nav_journal": "Diário",
+  "hero_eyebrow": "Portfólio de engenharia de IA",
+  "hero_first": "Da Sociologia",
+  "hero_second": "à IA aplicada.",
+  "hero_intro": "Sou Danilo Carvalho, estudante de Inteligência Artificial. Desenvolvo sistemas que encontram produtos por foto e transformam pedidos em português em ações.",
+  "work_label": "Explorar projetos",
+  "resume_label": "Ver currículo em inglês",
+  "focus": "Projeto em destaque",
+  "focus_project": "Forma / Busca visual",
+  "work_overline": "Demonstrações interativas",
+  "work_title": "Projetos em destaque",
+  "journal_all": "Ver todo o diário",
+  "read_case": "Ler estudo de caso",
+  "journey_overline": "Trajetória",
+  "journey_title": "Da sala de aula ao laboratório.",
+  "journey_intro": "Ensinar Sociologia me ajudou a tornar ideias abstratas mais concretas. Hoje uso exemplos, código e resultados de testes para explicar como meus projetos de IA funcionam.",
+  "full_resume": "Ler currículo em inglês",
+  "journal_overline": "Caderno de projetos",
+  "journal_title": "Diário de projetos",
+  "contact_overline": "Contato",
+  "contact_title": "Vamos conversar sobre estágio?",
+  "contact_copy": "Busco estágio em engenharia de IA em uma equipe internacional. Você pode falar comigo diretamente por e-mail.",
+  "archive_intro": "Estudos de caso, notas de estudo independente e aprendizados da minha experiência profissional.",
+  "filters_label": "Filtrar publicações por categoria",
+  "singular": "publicação",
+  "plural": "publicações",
+  "empty": "Ainda não há publicações nesta categoria.",
+  "all": "Todas",
+  "academic": "Acadêmico",
+  "professional": "Profissional",
+  "personal": "Pessoal",
+  "case": "Estudo de caso",
+  "note": "Nota de diário",
+  "project": "Projeto",
+  "resources_title": "Arquivos do projeto",
+  "metrics_title": "Resultados do piloto",
+  "stack_title": "Ferramentas e métodos",
+  "audio_title": "Ouça a gravação de teste",
+  "audio_label": "Voz sintética dizendo “Pesquisar café na Wikipédia”.",
+  "translated_en": "Texto em inglês",
+  "translated_pt": "Texto em português",
+  "all_entries": "Todas as publicações",
+  "home_title": "Danilo Carvalho | Portfólio de Engenharia de IA",
+  "home_description": "Conheça os projetos de visão computacional e linguagem de Danilo Carvalho, com demonstrações, código e sua trajetória da docência em Sociologia à IA aplicada.",
+  "areas": [
+    {
+      "icon": "scan",
+      "label": "Visão computacional",
+      "slug": "forma"
+    },
+    {
+      "icon": "sound",
+      "label": "Voz e linguagem",
+      "slug": "lume"
+    },
+    {
+      "icon": "layers",
+      "label": "Machine learning",
+      "slug": "forma"
+    },
+    {
+      "icon": "chart",
+      "label": "Avaliação de modelos",
+      "slug": "reading-a-visual-ranking"
+    }
+  ],
+  "milestones": [
+    {
+      "when": "Experiência profissional",
+      "title": "Professor de Sociologia no ensino médio",
+      "body": "Licenciado em Ciências Sociais pela Universidade Federal de Uberlândia (UFU). Trabalhei conceitos abstratos com alunos do ensino médio em linguagem do dia a dia."
+    },
+    {
+      "when": "Formação técnica",
+      "title": "Técnico em Inteligência Artificial",
+      "body": "Concluí o curso técnico em IA da LA Educação. Minha formação complementar inclui cibersegurança e machine learning pela DIO."
+    },
+    {
+      "when": "Previsão de conclusão · dezembro de 2027",
+      "title": "Graduação tecnológica em Inteligência Artificial",
+      "body": "Curso Inteligência Artificial na Universidade Santa Cecília (UNISANTA) e desenvolvo meu inglês técnico no English4Tech da DIO."
+    }
+  ]
+}

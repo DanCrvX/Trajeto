@@ -1,0 +1,138 @@
+{
+  "slug": "forma",
+  "date": "2026-12-07",
+  "category": "personal",
+  "kind": "case",
+  "priority": 4,
+  "featured": true,
+  "cover": "assets/media/forma-cover.webp",
+  "coverAlt": {
+    "en": "A rose rectangular watch query and two retrieved catalog watches.",
+    "pt": "Um relógio retangular rosé e dois relógios recuperados do catálogo."
+  },
+  "stack": [
+    "Python",
+    "NumPy",
+    "CNN",
+    "FastAPI"
+  ],
+  "text": {
+    "en": {
+      "title": "Forma",
+      "subtitle": "Visual product search",
+      "area": "Computer vision",
+      "summary": "A shopper has a photo, but no product name. Forma ranks catalog items by shape, color and texture.",
+      "sections": [
+        {
+          "heading": "Finding the same style",
+          "paragraphs": [
+            "For this personal project, I built a search tool for a small retail catalog. A shopper can upload a picture of a watch, shirt, bike or shoe and inspect the five closest matches. Each result includes a visual affinity score."
+          ]
+        },
+        {
+          "heading": "How the ranking works",
+          "paragraphs": [
+            "A three-layer convolutional network built in NumPy encodes each image as 48 values. The ranking combines that embedding (62%) with color (25%) and silhouette and texture (13%). A browser demo and a Python API use the trained model."
+          ]
+        },
+        {
+          "heading": "What the pilot measured",
+          "paragraphs": [
+            "I compared four methods using 16 held-out synthetic queries against 32 catalog products. For the hybrid model, 77 of the 80 returned positions matched the query category. All 16 first suggestions matched the visual style.",
+            "The network alone returned two more correct-category items, but missed the top style on two queries. For a graphite running shoe, the hybrid model also returned a black watch in third place. Testing with customer photos would show how often color outweighs shape in a real catalog."
+          ]
+        }
+      ]
+    },
+    "pt": {
+      "title": "Forma",
+      "subtitle": "Busca visual de produtos",
+      "area": "Visão computacional",
+      "summary": "O comprador tem uma foto, mas não sabe o nome do produto. O Forma encontra itens parecidos por formato, cor e textura.",
+      "sections": [
+        {
+          "heading": "Encontrar o mesmo estilo",
+          "paragraphs": [
+            "Neste projeto pessoal, desenvolvi uma busca para um pequeno catálogo de varejo. A pessoa envia a foto de um relógio, camiseta, bicicleta ou calçado e pode inspecionar as cinco sugestões mais próximas. Cada item recebe uma pontuação de afinidade visual."
+          ]
+        },
+        {
+          "heading": "Como funciona o ranking",
+          "paragraphs": [
+            "Uma rede convolucional de três camadas, implementada em NumPy, representa cada imagem com 48 valores. A busca combina essa representação (62%) com a cor (25%) e com a silhueta e a textura (13%). A demonstração no navegador e a API em Python usam o modelo treinado."
+          ]
+        },
+        {
+          "heading": "O que o piloto mediu",
+          "paragraphs": [
+            "Comparei quatro métodos com 16 consultas sintéticas reservadas e um catálogo de 32 produtos. No modelo híbrido, 77 das 80 sugestões pertenciam à categoria esperada. Em todas as 16 consultas, a primeira sugestão tinha o estilo correto.",
+            "A rede isolada acertou a categoria em duas sugestões a mais, mas errou o estilo no primeiro lugar em duas consultas. Ao buscar um tênis grafite, o modelo híbrido também trouxe um relógio preto em terceiro lugar. Fotos reais de clientes permitiriam medir com que frequência a cor pesa mais que a forma."
+          ]
+        }
+      ]
+    }
+  },
+  "stats": [
+    {
+      "value": "77/80",
+      "label": {
+        "en": "correct-category recommendations",
+        "pt": "sugestões na categoria certa"
+      }
+    },
+    {
+      "value": "16/16",
+      "label": {
+        "en": "first matches in the target style",
+        "pt": "primeiras sugestões com o estilo certo"
+      }
+    }
+  ],
+  "photos": [
+    {
+      "src": "assets/media/forma-ranking.webp",
+      "alt": {
+        "en": "Notebook output showing the query watch and the three highest-ranked watches.",
+        "pt": "Saída do notebook com o relógio de consulta e os três primeiros resultados."
+      },
+      "caption": {
+        "en": "Output from the executed notebook. The rectangular coral watch ranked first for the rose query.",
+        "pt": "Saída do notebook executado. O relógio retangular coral veio em primeiro na busca pelo modelo rosé."
+      }
+    }
+  ],
+  "resources": [
+    {
+      "path": "demos/forma.html",
+      "label": {
+        "en": "Try Forma · Portuguese",
+        "pt": "Testar o Forma"
+      },
+      "kind": "demo"
+    },
+    {
+      "path": "evidence/Forma-report-PT.pdf",
+      "label": {
+        "en": "Pilot report · PDF, PT",
+        "pt": "Relatório do piloto · PDF"
+      },
+      "kind": "document"
+    },
+    {
+      "path": "evidence/Forma.ipynb",
+      "label": {
+        "en": "Executed notebook · IPYNB",
+        "pt": "Notebook executado · IPYNB"
+      },
+      "kind": "code"
+    },
+    {
+      "path": "evidence/Forma-source.zip",
+      "label": {
+        "en": "Code, data and weights · ZIP",
+        "pt": "Código, dados e pesos · ZIP"
+      },
+      "kind": "zip"
+    }
+  ]
+}

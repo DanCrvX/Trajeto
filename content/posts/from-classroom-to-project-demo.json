@@ -1,0 +1,72 @@
+{
+  "slug": "from-classroom-to-project-demo",
+  "date": "2026-12-07",
+  "category": "professional",
+  "kind": "note",
+  "priority": 1,
+  "stack": [],
+  "text": {
+    "en": {
+      "title": "What teaching brings to my AI work",
+      "subtitle": "",
+      "area": "Career note",
+      "summary": "A lesson from teaching sociology applied to the way I explain a voice assistant.",
+      "sections": [
+        {
+          "heading": "Start with a concrete question",
+          "paragraphs": [
+            "When I taught sociology in high school, part of my job was putting abstract concepts into everyday language. In a project walkthrough, I start with a question the visitor can answer by trying the system."
+          ]
+        },
+        {
+          "heading": "Show one exchange",
+          "paragraphs": [
+            "In Lume, type “Abra a Wikipédia”. The assistant asks what to search for. Reply “redes neurais” and inspect the resulting link. That short exchange shows what it means to keep track of a request across two turns."
+          ]
+        },
+        {
+          "heading": "Give the number a subject",
+          "paragraphs": [
+            "When I explain the result “56 out of 60”, I explain that the test used written requests in Portuguese, each labeled by intended action. That gives a recruiter a concrete way to understand the result before reading the implementation."
+          ]
+        }
+      ]
+    },
+    "pt": {
+      "title": "O que a docência traz para o meu trabalho em IA",
+      "subtitle": "",
+      "area": "Nota de trajetória",
+      "summary": "Uma lição das aulas de Sociologia aplicada à apresentação de um assistente de voz.",
+      "sections": [
+        {
+          "heading": "Começar por uma pergunta concreta",
+          "paragraphs": [
+            "Quando dei aula de Sociologia no ensino médio, parte do meu trabalho era explicar conceitos abstratos com palavras do dia a dia. Ao apresentar um projeto, começo por uma pergunta que a própria pessoa pode responder ao testar o sistema."
+          ]
+        },
+        {
+          "heading": "Mostrar uma conversa",
+          "paragraphs": [
+            "No Lume, digite “Abra a Wikipédia”. O assistente pergunta qual assunto deve procurar. Responda “redes neurais” e confira o link. Essa breve troca mostra o que significa lembrar um pedido de uma mensagem para a outra."
+          ]
+        },
+        {
+          "heading": "Dizer o que o número mede",
+          "paragraphs": [
+            "Ao explicar o resultado de 56 em 60, identifico os exemplos avaliados. Eram pedidos escritos em português, rotulados pela ação pretendida. Assim, quem lê consegue interpretar o número antes de entrar no código."
+          ]
+        }
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "demos/lume.html",
+      "label": {
+        "en": "Follow the example in Lume · PT",
+        "pt": "Repetir o exemplo no Lume"
+      },
+      "kind": "demo"
+    }
+  ]
+}

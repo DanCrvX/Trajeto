@@ -1,0 +1,139 @@
+{
+  "slug": "lume",
+  "date": "2026-12-07",
+  "category": "personal",
+  "kind": "case",
+  "priority": 3,
+  "featured": true,
+  "cover": "assets/media/lume-cover.webp",
+  "coverAlt": {
+    "en": "Waveform and spectrum of the recorded Portuguese Wikipedia command.",
+    "pt": "Forma de onda e espectro da gravação do comando de busca na Wikipédia."
+  },
+  "stack": [
+    "Python",
+    "scikit-learn",
+    "TF-IDF",
+    "JavaScript"
+  ],
+  "text": {
+    "en": {
+      "title": "Lume",
+      "subtitle": "Portuguese voice assistant",
+      "area": "Natural language processing",
+      "summary": "Turn a spoken or typed request into a Wikipedia search, a YouTube action or a nearby pharmacy lookup.",
+      "sections": [
+        {
+          "heading": "From a request to an action",
+          "paragraphs": [
+            "I built Lume as a personal project for Brazilian Portuguese. If someone asks to search Wikipedia without naming a topic, the assistant asks a follow-up, remembers the pending action and uses the reply to build the search. The demo includes recorded requests you can try without a microphone."
+          ]
+        },
+        {
+          "heading": "Two different recognition tasks",
+          "paragraphs": [
+            "The text classifier uses word and character TF-IDF features and logistic regression to distinguish six intents. A separate acoustic recognizer matches three fixed commands. The browser also accepts typed requests. The full project includes optional local Whisper dictation."
+          ]
+        },
+        {
+          "heading": "Measuring the two tasks separately",
+          "paragraphs": [
+            "After training on 240 sentences and calibrating on 36, the text classifier correctly labeled 56 of 60 held-out requests, with ten examples per intent.",
+            "For audio, the three commands spoken by one held-out synthetic voice were each tested clean, with added noise and at a faster speed. All nine command variants matched. All twelve variants of four out-of-vocabulary phrases were rejected. Human speakers, live microphone conditions and unrestricted dictation require separate evaluation."
+          ]
+        }
+      ]
+    },
+    "pt": {
+      "title": "Lume",
+      "subtitle": "Assistente de voz em português",
+      "area": "Processamento de linguagem natural",
+      "summary": "Um pedido falado ou digitado vira uma busca na Wikipédia, uma ação no YouTube ou uma consulta por farmácias próximas.",
+      "sections": [
+        {
+          "heading": "Do pedido à ação",
+          "paragraphs": [
+            "Desenvolvi o Lume como um projeto pessoal para o português brasileiro. Se a pessoa pede uma pesquisa na Wikipédia sem indicar o tema, o assistente faz uma pergunta, guarda a ação pendente e usa a resposta para montar a busca. A demonstração oferece gravações para experimentar antes de conectar um microfone."
+          ]
+        },
+        {
+          "heading": "Duas tarefas de reconhecimento",
+          "paragraphs": [
+            "O classificador de texto usa TF-IDF de palavras e caracteres e regressão logística para distinguir seis intenções. Um reconhecedor acústico separado compara três comandos fixos. O navegador também aceita pedidos digitados. O pacote completo inclui a opção de ditado local com Whisper."
+          ]
+        },
+        {
+          "heading": "Como cada etapa foi medida",
+          "paragraphs": [
+            "Após treinar com 240 frases e calibrar com 36, o classificador de texto acertou 56 dos 60 pedidos reservados, com dez exemplos por intenção.",
+            "No teste de áudio, uma voz sintética reservada pronunciou três comandos. Cada um foi testado limpo, com ruído e mais rápido. As nove variações foram reconhecidas. As doze variações de quatro frases fora do vocabulário foram rejeitadas. Vozes humanas, microfone ao vivo e ditado livre exigem avaliação própria."
+          ]
+        }
+      ]
+    }
+  },
+  "stats": [
+    {
+      "value": "56/60",
+      "label": {
+        "en": "correct text intent predictions",
+        "pt": "intenções de texto corretas"
+      }
+    },
+    {
+      "value": "9/9",
+      "label": {
+        "en": "synthetic fixed-command variants recognized",
+        "pt": "variações sintéticas de comandos reconhecidas"
+      }
+    }
+  ],
+  "photos": [
+    {
+      "src": "assets/media/lume-interface.webp",
+      "alt": {
+        "en": "The Lume interface displaying a transcription and a Wikipedia search action.",
+        "pt": "Tela do Lume mostrando a transcrição e a ação de pesquisa na Wikipédia."
+      },
+      "caption": {
+        "en": "The interface after processing “Pesquisar café na Wikipédia”. The visitor can inspect the destination before opening it.",
+        "pt": "A interface depois de processar “Pesquisar café na Wikipédia”. A pessoa pode conferir o destino antes de abri-lo."
+      }
+    }
+  ],
+  "audio": "assets/media/lume-wiki.wav",
+  "resources": [
+    {
+      "path": "demos/lume.html",
+      "label": {
+        "en": "Try Lume · Portuguese",
+        "pt": "Testar o Lume"
+      },
+      "kind": "demo"
+    },
+    {
+      "path": "evidence/Lume-guide-PT.pdf",
+      "label": {
+        "en": "User guide and evaluation · PDF, PT",
+        "pt": "Guia e avaliação · PDF"
+      },
+      "kind": "document"
+    },
+    {
+      "path": "evidence/Lume.ipynb",
+      "label": {
+        "en": "Executed notebook · IPYNB",
+        "pt": "Notebook executado · IPYNB"
+      },
+      "kind": "code"
+    },
+    {
+      "path": "evidence/Lume-source.zip",
+      "label": {
+        "en": "Code, data and models · ZIP",
+        "pt": "Código, dados e modelos · ZIP"
+      },
+      "kind": "zip"
+    }
+  ]
+}

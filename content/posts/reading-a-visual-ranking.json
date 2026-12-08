@@ -1,0 +1,80 @@
+{
+  "slug": "reading-a-visual-ranking",
+  "date": "2026-12-07",
+  "category": "academic",
+  "kind": "note",
+  "priority": 2,
+  "stack": [],
+  "text": {
+    "en": {
+      "title": "What counts as a good match?",
+      "subtitle": "",
+      "area": "Study note",
+      "summary": "A worked example of precision at five, using the saved rankings from Forma.",
+      "sections": [
+        {
+          "heading": "Pick the unit first",
+          "paragraphs": [
+            "For one query, I take the first five suggestions and count how many share the category of the reference image. Four matching categories give a precision at five of 4 ÷ 5 = 80%. The position of the first same-style item answers a different question."
+          ]
+        },
+        {
+          "heading": "Read the experiment",
+          "paragraphs": [
+            "The Forma notebook evaluates 16 synthetic queries. Its hybrid ranking returns 77 correct categories across 80 positions, so the average precision at five is 96.25%. Every query returns five results, which gives each query equal weight."
+          ]
+        },
+        {
+          "heading": "Look at the misses",
+          "paragraphs": [
+            "The graphite running shoe retrieved a dark watch in third place. Looking at the images makes the error easier to explain than the average alone. The next experiment would use real photographs with varied lighting and backgrounds. This is an independent study note based on the personal project."
+          ]
+        }
+      ]
+    },
+    "pt": {
+      "title": "O que conta como uma boa recomendação?",
+      "subtitle": "",
+      "area": "Nota de estudo",
+      "summary": "Um exemplo resolvido de precisão nas cinco primeiras posições, com o ranking salvo pelo Forma.",
+      "sections": [
+        {
+          "heading": "Escolher a unidade de análise",
+          "paragraphs": [
+            "Para uma consulta, pego as cinco primeiras sugestões e conto quantas têm a categoria da imagem de referência. Quatro acertos dão uma precisão de 4 ÷ 5 = 80%. A posição do primeiro item do mesmo estilo responde a outra pergunta."
+          ]
+        },
+        {
+          "heading": "Ler o experimento",
+          "paragraphs": [
+            "O notebook do Forma avalia 16 consultas sintéticas. O ranking híbrido retornou a categoria correta em 77 das 80 posições. A precisão média nas cinco primeiras foi de 96,25%. Como cada consulta devolve cinco resultados, todas têm o mesmo peso."
+          ]
+        },
+        {
+          "heading": "Examinar os erros",
+          "paragraphs": [
+            "O tênis de corrida grafite trouxe um relógio escuro na terceira posição. Observar as imagens ajuda a explicar o erro escondido na média. Um próximo experimento poderia usar fotos reais, com variações de iluminação e fundo. Esta é uma nota de estudo independente baseada no projeto pessoal."
+          ]
+        }
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "evidence/Forma.ipynb",
+      "label": {
+        "en": "Inspect the notebook · IPYNB",
+        "pt": "Examinar o notebook · IPYNB"
+      },
+      "kind": "code"
+    },
+    {
+      "path": "evidence/Forma-report-PT.pdf",
+      "label": {
+        "en": "See the pilot results · PDF, PT",
+        "pt": "Ver os resultados do piloto · PDF"
+      },
+      "kind": "document"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comece aqui · Portfólio de Danilo Carvalho</title><link rel="stylesheet" href="assets/style.css"><style>header.guide{padding:46px 0;background:#0b2421;color:#f4faf4}.guide h1{font-size:clamp(2.4rem,5vw,4rem);margin:9px 0}.guide p{max-width:66ch}.manual{max-width:830px;margin:36px auto 75px}.manual h2{font-size:1.65rem;margin:30px 0 10px}.manual li{margin:.65rem 0}.manual p,.manual ol{margin:10px 0}.manual summary,.manual a{text-decoration:underline;text-underline-offset:4px}.manual pre{padding:16px;overflow:auto;background:#102b22;color:#e2f5e5;font-size:.85rem;line-height:1.5;border-radius:5px}.manual code{overflow-wrap:anywhere}.manual summary{cursor:pointer}.guide .actions{margin-top:22px}#copy-status{min-height:1em;font-size:.9rem}</style></head><body><header class="guide"><div class="wrap"><span class="eyebrow">Danilo Carvalho</span><h1>Seu portfólio no GitHub</h1><p>Abra o portfólio no computador e siga os passos para publicá-lo no GitHub Pages.</p><div class="actions"><a class="btn lime" href="index.html">Abrir o portfólio</a><a class="btn dark-ghost" href="pt/index.html">Abrir em português</a></div></div></header><main class="manual wrap"><h2>Primeira publicação</h2><ol><li>Extraia todo o arquivo ZIP. Crie um <a href="https://github.com/new">repositório público no GitHub</a>, por exemplo <code>ai-portfolio</code>. Selecione a ramificação <strong>main</strong> e marque a opção de criar um README.</li><li>Abra <strong>Settings → Pages → Build and deployment</strong> e escolha <strong>GitHub Actions</strong> em <strong>Source</strong>.</li><li>Na aba <strong>Code</strong>, escolha <strong>Add file → Upload files</strong>. Arraste o conteúdo da pasta extraída para a página e confirme em <strong>Commit changes</strong>. Na raiz devem aparecer <code>build.py</code> e as pastas <code>assets</code>, <code>content</code> e <code>templates</code>.</li><li>Confira se o arquivo <code>.github/workflows/pages.yml</code> também entrou. Se a pasta foi omitida no envio pelo navegador, siga a instrução logo abaixo.</li><li>Na aba <strong>Actions</strong>, acompanhe <strong>Publish portfolio to GitHub Pages</strong>. Quando terminar com sucesso, abra <strong>Settings → Pages → Visit site</strong>. Esse é o link que você pode usar no LinkedIn e nas candidaturas.</li></ol><details><summary>Adicionar o arquivo de publicação se a pasta .github foi omitida</summary><p>Na aba <strong>Code</strong>, escolha <strong>Add file → Create new file</strong>. No nome, digite <code>.github/workflows/pages.yml</code>. Copie o conteúdo abaixo para o arquivo e confirme em <strong>Commit changes</strong>. Se já tiver feito o envio antes de ativar o Pages, rode o fluxo novamente em <strong>Actions → Publish portfolio to GitHub Pages → Run workflow</strong>.</p><button class="btn plain" type="button" id="copy">Copiar fluxo de publicação</button><p id="copy-status" role="status"></p><pre id="workflow">name: Publish portfolio to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Prepare Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Render both languages and every post
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 build.py
+      - name: Upload the static site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+</pre></details><p><a href="README.md">Ler a documentação do portfólio</a> · <a href="https://docs.github.com/pt/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages">Consultar o guia oficial do GitHub</a></p></main><script>document.querySelector('#copy').addEventListener('click',async()=>{const block=document.querySelector('#workflow'),status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText(block.textContent);status.textContent='Fluxo copiado.'}catch{const range=document.createRange();range.selectNodeContents(block);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Texto selecionado. Pressione Ctrl+C ou use Copiar no menu.'}});</script></body></html>

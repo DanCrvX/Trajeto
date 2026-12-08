@@ -1,0 +1,96 @@
+{
+  "locale": "en",
+  "skip": "Skip to content",
+  "place": "Uberlândia, Brazil",
+  "available": "Open to internships",
+  "language_label": "Site language",
+  "home_label": "Danilo Carvalho · Home",
+  "nav_label": "Main navigation",
+  "menu_label": "Menu",
+  "contact_label": "Get in touch",
+  "nav_projects": "Projects",
+  "nav_journey": "My journey",
+  "nav_journal": "Journal",
+  "hero_eyebrow": "AI engineering portfolio",
+  "hero_first": "From sociology",
+  "hero_second": "to applied AI.",
+  "hero_intro": "I’m Danilo Carvalho, an AI student in Brazil. I build systems that find products from photos and turn spoken Portuguese into actions.",
+  "work_label": "Explore projects",
+  "resume_label": "View résumé",
+  "focus": "Featured project",
+  "focus_project": "Forma / Visual search",
+  "work_overline": "Interactive demos",
+  "work_title": "Selected projects",
+  "journal_all": "Browse the journal",
+  "read_case": "Read case study",
+  "journey_overline": "Background",
+  "journey_title": "From the classroom to the lab.",
+  "journey_intro": "Teaching sociology taught me how to make an abstract idea concrete. Today I use examples, code and test results to explain how my AI projects work.",
+  "full_resume": "Read my résumé",
+  "journal_overline": "Field notes",
+  "journal_title": "Project journal",
+  "contact_overline": "Contact",
+  "contact_title": "Let’s talk about an internship.",
+  "contact_copy": "I’m looking for an AI engineering internship with an international team. You can reach me directly by email.",
+  "archive_intro": "Case studies, independent study notes and lessons from my professional experience.",
+  "filters_label": "Filter entries by category",
+  "singular": "entry",
+  "plural": "entries",
+  "empty": "No entries in this category yet.",
+  "all": "All",
+  "academic": "Academic",
+  "professional": "Professional",
+  "personal": "Personal",
+  "case": "Case study",
+  "note": "Journal note",
+  "project": "Project",
+  "resources_title": "Project files",
+  "metrics_title": "Pilot results",
+  "stack_title": "Tools and methods",
+  "audio_title": "Listen to the test recording",
+  "audio_label": "Synthetic voice saying “Pesquisar café na Wikipédia”.",
+  "translated_en": "Written in English",
+  "translated_pt": "Written in Portuguese",
+  "all_entries": "All journal entries",
+  "home_title": "Danilo Carvalho | AI Engineering Portfolio",
+  "home_description": "Explore Danilo Carvalho’s computer vision and language projects, interactive demos, source code and path from teaching sociology to applied AI.",
+  "areas": [
+    {
+      "icon": "scan",
+      "label": "Computer vision",
+      "slug": "forma"
+    },
+    {
+      "icon": "sound",
+      "label": "Speech & language",
+      "slug": "lume"
+    },
+    {
+      "icon": "layers",
+      "label": "Machine learning",
+      "slug": "forma"
+    },
+    {
+      "icon": "chart",
+      "label": "Model evaluation",
+      "slug": "reading-a-visual-ranking"
+    }
+  ],
+  "milestones": [
+    {
+      "when": "Professional experience",
+      "title": "High school sociology teacher",
+      "body": "Teaching degree in Social Sciences from the Federal University of Uberlândia (UFU). I taught students to work through abstract concepts using everyday language."
+    },
+    {
+      "when": "Technical education",
+      "title": "Technical diploma in Artificial Intelligence",
+      "body": "I completed the technical AI program at LA Educação. My further training includes cybersecurity and machine learning at DIO."
+    },
+    {
+      "when": "Expected December 2027",
+      "title": "Undergraduate degree in Artificial Intelligence",
+      "body": "I’m studying AI at Universidade Santa Cecília (UNISANTA) and developing my technical English through DIO’s English4Tech program."
+    }
+  ]
+}

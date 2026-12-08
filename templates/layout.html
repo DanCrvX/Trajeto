@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="$locale">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title><meta name="description" content="$description"><meta name="theme-color" content="#071717">
+  <meta property="og:title" content="$title"><meta property="og:description" content="$description"><meta property="og:type" content="$og_type">$head_extra
+  <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${root}assets/style.css"><script defer src="${root}assets/site.js"></script>
+</head>
+<body class="$page_class">
+<a class="skip" href="#main">$skip</a>
+$icons
+<header class="mast">
+  <div class="utility wrap"><span class="location">$pin $place</span><div class="utility-right"><span class="availability"><i></i>$available</span><div class="languages" aria-label="$language_label">$languages</div></div></div>
+  <div class="nav-wrap wrap"><div class="nav-bar"><a class="brand" href="$home" aria-label="$home_label">$mark<span>Danilo Carvalho<span class="brand-dot">.</span></span></a>
+    <nav class="desktop-links" aria-label="$nav_label">$nav</nav><a class="nav-contact" href="$contact">$mail $contact_label</a>
+    <details class="mobile-nav"><summary aria-label="$menu_label"><span class="hamb"><i></i><i></i><i></i></span><span>$menu_label</span></summary><nav aria-label="$nav_label">$nav<a href="$contact">$contact_label</a></nav></details>
+  </div></div>
+</header>
+<main id="main" tabindex="-1">$body</main>
+<footer class="footer"><div class="wrap foot-inner"><a class="brand" href="$home">$mark<span>Danilo Carvalho<span class="brand-dot">.</span></span></a><span>© 2026 Danilo Carvalho</span>$source_link</div></footer>
+</body></html>
